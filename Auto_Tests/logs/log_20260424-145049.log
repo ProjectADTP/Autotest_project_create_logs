@@ -1,0 +1,72 @@
+
+-----
+Test:tests/test_response_value.py::TestCreatePlace::test_create_new_place (call)
+Time:2026-04-24 14:50:49.967770
+Request method:POST
+Request url:https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+Response code:200
+Response text:{"status":"OK","place_id":"dacbb70b3f98d2b18c077a8788155778","scope":"APP","reference":"d99727f634e94b42af502135a18f3eb9d99727f634e94b42af502135a18f3eb9","id":"d99727f634e94b42af502135a18f3eb9"}
+Response headers:{'Date': 'Fri, 24 Apr 2026 11:51:00 GMT', 'Server': 'Apache/2.4.52 (Ubuntu)', 'Strict-Transport-Security': 'max-age=604800; includeSubDomains', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Max-Age': '3600', 'Access-Control-Allow-Headers': 'Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With', 'Content-Length': '194', 'Keep-Alive': 'timeout=5, max=100', 'Connection': 'Keep-Alive', 'Content-Type': 'application/json;charset=UTF-8'}
+Response cookies:{}
+
+-----
+
+-----
+Test:tests/test_response_value.py::TestCreatePlace::test_create_new_place (call)
+Time:2026-04-24 14:51:02.823536
+Request method:GET
+Request url:https://rahulshettyacademy.com/maps/api/place/get/json?key=qaclick123&place_id=dacbb70b3f98d2b18c077a8788155778
+Response code:200
+Response text:{"location":{"latitude":"-38.383494","longitude":"33.427362"},"accuracy":"50","name":"Frontline house","phone_number":"(+91) 983 893 3937","address":"29, side layout, cohen 09","types":"shoe park,shop","website":"https:\/\/google.com","language":"French-IN"}
+Response headers:{'Date': 'Fri, 24 Apr 2026 11:51:02 GMT', 'Server': 'Apache/2.4.52 (Ubuntu)', 'Strict-Transport-Security': 'max-age=604800; includeSubDomains', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Max-Age': '3600', 'Access-Control-Allow-Headers': 'Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With', 'Content-Length': '258', 'Keep-Alive': 'timeout=5, max=100', 'Connection': 'Keep-Alive', 'Content-Type': 'application/json;charset=UTF-8'}
+Response cookies:{}
+
+-----
+
+-----
+Test:tests/test_response_value.py::TestCreatePlace::test_create_new_place (call)
+Time:2026-04-24 14:51:07.023281
+Request method:PUT
+Request url:https://rahulshettyacademy.com/maps/api/place/update/json?key=qaclick123
+Response code:200
+Response text:{"msg":"Address successfully updated"}
+Response headers:{'Date': 'Fri, 24 Apr 2026 11:51:05 GMT', 'Server': 'Apache/2.4.52 (Ubuntu)', 'Strict-Transport-Security': 'max-age=604800; includeSubDomains', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Max-Age': '3600', 'Access-Control-Allow-Headers': 'Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With', 'Content-Length': '38', 'Keep-Alive': 'timeout=5, max=100', 'Connection': 'Keep-Alive', 'Content-Type': 'application/json;charset=UTF-8'}
+Response cookies:{}
+
+-----
+
+-----
+Test:tests/test_response_value.py::TestCreatePlace::test_create_new_place (call)
+Time:2026-04-24 14:51:11.516298
+Request method:GET
+Request url:https://rahulshettyacademy.com/maps/api/place/get/json?key=qaclick123&place_id=dacbb70b3f98d2b18c077a8788155778
+Response code:200
+Response text:{"location":{"latitude":"-38.383494","longitude":"33.427362"},"accuracy":"50","name":"Frontline house","phone_number":"(+91) 983 893 3937","address":"100 Lenina street, RU","types":"shoe park,shop","website":"https:\/\/google.com","language":"French-IN"}
+Response headers:{'Date': 'Fri, 24 Apr 2026 11:51:10 GMT', 'Server': 'Apache/2.4.52 (Ubuntu)', 'Strict-Transport-Security': 'max-age=604800; includeSubDomains', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Max-Age': '3600', 'Access-Control-Allow-Headers': 'Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With', 'Content-Length': '254', 'Keep-Alive': 'timeout=5, max=100', 'Connection': 'Keep-Alive', 'Content-Type': 'application/json;charset=UTF-8'}
+Response cookies:{}
+
+-----
+
+-----
+Test:tests/test_response_value.py::TestCreatePlace::test_create_new_place (call)
+Time:2026-04-24 14:51:14.066615
+Request method:DELETE
+Request url:https://rahulshettyacademy.com/maps/api/place/delete/json?key=qaclick123
+Response code:200
+Response text:{"status":"OK"}
+Response headers:{'Date': 'Fri, 24 Apr 2026 11:51:12 GMT', 'Server': 'Apache/2.4.52 (Ubuntu)', 'Strict-Transport-Security': 'max-age=604800; includeSubDomains', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Max-Age': '3600', 'Access-Control-Allow-Headers': 'Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With', 'Content-Length': '15', 'Keep-Alive': 'timeout=5, max=100', 'Connection': 'Keep-Alive', 'Content-Type': 'application/json;charset=UTF-8'}
+Response cookies:{}
+
+-----
+
+-----
+Test:tests/test_response_value.py::TestCreatePlace::test_create_new_place (call)
+Time:2026-04-24 14:51:17.479287
+Request method:GET
+Request url:https://rahulshettyacademy.com/maps/api/place/get/json?key=qaclick123&place_id=dacbb70b3f98d2b18c077a8788155778
+Response code:404
+Response text:{"msg":"Get operation failed, looks like place_id  doesn't exists"}
+Response headers:{'Date': 'Fri, 24 Apr 2026 11:51:16 GMT', 'Server': 'Apache/2.4.52 (Ubuntu)', 'Strict-Transport-Security': 'max-age=604800; includeSubDomains', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Max-Age': '3600', 'Access-Control-Allow-Headers': 'Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With', 'Content-Length': '67', 'Keep-Alive': 'timeout=5, max=100', 'Connection': 'Keep-Alive', 'Content-Type': 'application/json;charset=UTF-8'}
+Response cookies:{}
+
+-----
